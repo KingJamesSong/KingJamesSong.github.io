@@ -2,6 +2,5 @@
   title = {{Dynamic Kuramoto-Hodge Operators for PDEs on Complex Geometries and Topologies}},
   author = {Xiang Li and Yue Song},
   booktitle = {International Conference on Learning Representations},
-  year = {2027},
-  url = {https://openreview.net/forum?id=Fl0nktsRdu}
+  year = {2027}
 }

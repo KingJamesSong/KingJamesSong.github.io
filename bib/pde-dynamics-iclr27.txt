@@ -2,6 +2,5 @@
   title = {{Do Neural PDE Solvers Learn the Right Dynamics?}},
   author = {Haonan Li and Yue Song and Bin Yang and Kaihong Luo},
   booktitle = {International Conference on Learning Representations},
-  year = {2027},
-  url = {https://openreview.net/forum?id=a07RflHySp}
+  year = {2027}
 }
